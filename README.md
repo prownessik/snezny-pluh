@@ -12,6 +12,8 @@ Zasněžené horské parkoviště, radlice a společná směna až pro čtyři h
 
 ## Aktualizace
 
-Spouštěč kontroluje nová vydání při startu. Když je dostupná novější verze, vyber **Aktualizovat** nebo **Hrát bez aktualizace**. Pro instalaci zavři ostatní kopie hry. Spouštěč ověří podpis a stažené soubory. Předchozí složka hry zůstane vedle nové jako záloha. Uložená směna se ukládá zvlášť.
+Spouštěč kontroluje nová vydání při startu. Když je dostupná novější verze, vyber **Aktualizovat** nebo **Hrát bez aktualizace**. Pro instalaci zavři ostatní kopie hry. Od V.1.2.4 se stahují jen změněné soubory. Spouštěč ověří podpis a obsah aktualizace. Po úspěšné instalaci smaže dočasné zálohy. Uložená směna se ukládá zvlášť.
+
+Původní spouštěč V.1.2.3 stáhne ještě jednou celý balíček. Po prvním spuštění nové hry se automaticky vymění a odstraní nezměněnou zálohu V.1.2.3. Pokud do ní přidáš vlastní soubory, zůstane zachovaná.
 
 Pokud ještě používáš původní U lanovky, stáhni si tento ZIP poprvé ručně a pak používej nový spouštěč. Účet na GitHubu ke hraní nepotřebuješ.
